@@ -67,6 +67,7 @@ struct ClaudeConfig: Codable, Equatable {
         ("de-DE", "Deutsch"), ("de-AT", "Deutsch (Österreich)"), ("de-CH", "Deutsch (Schweiz)"),
         ("en-US", "English (US)"), ("en-GB", "English (UK)"), ("fr-FR", "French"),
         ("es-MX", "Spanish (Mexico)"), ("es-US", "Spanish (US)"), ("es-ES", "Spanish (Spain)"),("it-IT", "Italian"), ("tr-TR", "Turkish"), ("pl-PL", "Polish"),
+        ("pt-BR", "Português (Brasil)"), ("pt-PT", "Português (Portugal)"),
     ]
 
     static var defaultLanguage: String {
